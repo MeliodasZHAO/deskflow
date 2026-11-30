@@ -5,7 +5,7 @@ on:
 permissions:
   contents: read
 env:
-  DESKFLOW_REVIEW_SHA: 79bd191bdf034a34bf21ee4b0f5c9e98b99cd904
+  DESKFLOW_REVIEW_SHA: 59164284306e040b26bb096b6241a3944bddec07
 jobs:
   linux:
     runs-on: ubuntu-latest
